@@ -1,3 +1,5 @@
 print("helloworld")
 print("luquinhas")
 print("ai")
+result = sub(70, 3)
+print(result)
